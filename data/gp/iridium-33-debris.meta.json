@@ -2,7 +2,7 @@
   "group": "iridium-33-debris",
   "source_name": "celestrak_iridium_33_debris_snapshot",
   "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=iridium-33-debris&FORMAT=JSON",
-  "retrieved_at": "2026-12-06T09:33:42.998267Z",
+  "retrieved_at": "2026-12-06T18:20:46.886402Z",
   "retrieved_by": "github-actions",
   "object_count": 108,
   "live_download": false,
