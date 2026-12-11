@@ -2,7 +2,7 @@
   "group": "stations",
   "source_name": "celestrak_stations_snapshot",
   "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=JSON",
-  "retrieved_at": "2026-12-10T21:30:15.564156Z",
+  "retrieved_at": "2026-12-11T11:13:20.622830Z",
   "retrieved_by": "github-actions",
   "object_count": 18,
   "live_download": false,
