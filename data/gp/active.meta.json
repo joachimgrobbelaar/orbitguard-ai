@@ -2,9 +2,9 @@
   "group": "active",
   "source_name": "celestrak_active_snapshot",
   "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=JSON",
-  "retrieved_at": "2026-12-27T14:54:44.869508Z",
+  "retrieved_at": "2026-12-27T20:14:48.327566Z",
   "retrieved_by": "github-actions",
-  "object_count": 17004,
+  "object_count": 17003,
   "live_download": false,
   "note": "Snapshot of one CelesTrak active-group download. OrbitGuard did not contact CelesTrak when it displays this file. The retrieval time is when this job saved the response."
 }
